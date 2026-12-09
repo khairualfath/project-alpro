@@ -54,7 +54,7 @@
 
 ## Entri 3 – Tahap 3: Pengujian, Penyempurnaan Validasi, dan Dokumentasi Akhir
 
-- **Tanggal / Tahap:** [7 Desember 2026 / Tahap 3 (Pengujian, Penyempurnaan Validasi, dan Dokumentasi Akhir)
+- **Tanggal / Tahap:** 7 Desember 2026 / Tahap 3 (Pengujian, Penyempurnaan Validasi, dan Dokumentasi Akhir)
 - **Pekerjaan yang dilakukan:**
   - Melakukan pengujian terhadap fitur-fitur program menggunakan beberapa skenario input.
   - Menguji fitur pengaturan anggaran, penambahan barang, penampilan data, pengurutan Bubble Sort, dan pencarian Linear Search.
