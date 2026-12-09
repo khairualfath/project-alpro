@@ -70,13 +70,13 @@ Flowchart lengkap menggambarkan proses program mulai dari inisialisasi data, pen
 
 ### Flowchart Alur Utama (Mencakup Semua Menu)
 
-![Flowchart Alur Utama](docs/01_Flowchart_Menu_Utama.drawio.png)
+[Flowchart Alur Utama](docs/01_Flowchart_Menu_Utama.drawio.png)
 
 ### Flowchart Bubble Sort
 
 Algoritma Bubble Sort digunakan untuk mengurutkan data barang berdasarkan dua kriteria, yaitu prioritas dan harga.
 
-[Flowchart Buble Sort]()
+[Flowchart Buble Sort](docs/02_Flowchart_Bubble_Sort.drawio.png)
 
 **Kriteria pengurutan:**
 
