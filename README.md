@@ -81,7 +81,7 @@ gcc -Wall -Wextra src/main.c -o program.exe
 Dokumentasi pendukung proyek dapat diakses melalui folder `docs/`:
 
 - [Usulan Masalah](docs/usulan-masalah.md)
-- [Rancangan Program (Struct, Fungsi, Flowchart, dan Pseudocode)](docs/rancangan.md)
+- [Rancangan Program (Struct, Fungsidan Flowchart)](docs/rancangan.md)
 - [Laporan Akhir](docs/laporan.md)
 - [Dokumentasi Pengujian](docs/pengujian.md)
 - [Catatan Proses Pengerjaan (3 Entri)](docs/catatan-proses.md)
@@ -107,7 +107,7 @@ Dokumentasi pendukung proyek dapat diakses melalui folder `docs/`:
 
 ### Sumber Pustaka
 
-- Materi perkuliahan Algoritma dan Pemrograman C.
+- Materi perkuliahan Algoritma dan Pemrograman.
 - Referensi bahasa C, khususnya pustaka standar `stdio.h` dan `string.h`.
 - Materi algoritma Bubble Sort dan Linear Search.
 - Materi struktur data `struct` dan array dalam bahasa C.
