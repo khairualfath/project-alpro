@@ -91,7 +91,7 @@ Dokumentasi pendukung proyek dapat diakses melalui folder `docs/`:
 
 ## Video Presentasi
 
-- **Link Video:** [](https://youtu.be/q-brU4ufop4?si=TakFU1NUZQ3uiexr)
+- **Link Video:** [https://youtu.be/q-brU4ufop4?si=TakFU1NUZQ3uiexr](https://youtu.be/q-brU4ufop4?si=TakFU1NUZQ3uiexr)
 - **Durasi:** Maksimal 3 menit.
 
 ---
