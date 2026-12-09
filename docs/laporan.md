@@ -2,7 +2,7 @@
 
 - **Nama Lengkap:** Khairu Fakhri Al Fatih
 - **Kelas:** MKB 1A
-- **Mata Kuliah:** Algoritma dan Pemrograman C
+- **Mata Kuliah:** Algoritma dan Pemrograman
 - **Program Studi:** Mekatronika dan Kecerdasan Buatan
 
 ---
