@@ -76,6 +76,7 @@ Flowchart lengkap menggambarkan proses program mulai dari inisialisasi data, pen
 
 Algoritma Bubble Sort digunakan untuk mengurutkan data barang berdasarkan dua kriteria, yaitu prioritas dan harga.
 
+[Flowchart Buble Sort]()
 
 **Kriteria pengurutan:**
 
@@ -87,7 +88,7 @@ Algoritma Bubble Sort digunakan untuk mengurutkan data barang berdasarkan dua kr
 
 Linear Search digunakan untuk mencari barang berdasarkan nama dengan memeriksa data satu per satu.
 
-
+[Flowchart Linear Search]()
 
 **Alasan pemilihan Linear Search:**
 
