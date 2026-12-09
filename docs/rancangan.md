@@ -70,7 +70,7 @@ Flowchart lengkap menggambarkan proses program mulai dari inisialisasi data, pen
 
 ### Flowchart Alur Utama (Mencakup Semua Menu)
 
-
+![Flowchart Alur Utama](docs/01_Flowchart_Menu_Utama.drawio.png)
 
 ### Flowchart Bubble Sort
 
