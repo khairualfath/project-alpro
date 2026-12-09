@@ -81,10 +81,10 @@ gcc -Wall -Wextra src/main.c -o program.exe
 Dokumentasi pendukung proyek dapat diakses melalui folder `docs/`:
 
 - [Usulan Masalah](docs/usulan-masalah.md)
-- [Rancangan Program (Struct, Fungsidan Flowchart)](docs/rancangan.md)
+- [Rancangan Program](docs/rancangan.md)
 - [Laporan Akhir](docs/laporan.md)
 - [Dokumentasi Pengujian](docs/pengujian.md)
-- [Catatan Proses Pengerjaan (3 Entri)](docs/catatan-proses.md)
+- [Catatan Proses Pengerjaan](docs/catatan-proses.md)
 - [Pernyataan Penggunaan AI dan Sumber Lain](docs/penggunaan-ai.md)
 
 ---
