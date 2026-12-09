@@ -88,7 +88,7 @@ Algoritma Bubble Sort digunakan untuk mengurutkan data barang berdasarkan dua kr
 
 Linear Search digunakan untuk mencari barang berdasarkan nama dengan memeriksa data satu per satu.
 
-[Flowchart Linear Search]()
+[Flowchart Linear Search](docs/03_Flowchart_Linear_Search.drawio.png)
 
 **Alasan pemilihan Linear Search:**
 
