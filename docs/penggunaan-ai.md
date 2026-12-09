@@ -21,26 +21,26 @@ Saya menggunakan AI sebagai pendamping pembelajaran, bukan hanya untuk menghasil
 
 ## Daftar Interaksi AI Paling Berpengaruh (Maksimal 3)
 
-### Interaksi 1 – Penentuan Ide Proyek dan Perancangan Algoritma
+### Interaksi 1 – Bantuan Memahami Konsep Pemrograman C
 
-- **Pertanyaan / Perintah (Prompt):** Meminta bantuan mencari ide proyek untuk mata kuliah Algoritma dan Pemrograman C, kemudian mengembangkan konsep Sistem Perencanaan Pembelian Barang Berdasarkan Anggaran dan Prioritas.
-- **Ringkasan Keluaran AI:** Memberikan beberapa alternatif ide proyek, menjelaskan konsep sistem perencanaan pembelian, serta membantu menentukan penggunaan algoritma pengurutan berdasarkan prioritas dan harga. AI juga membantu menyusun pseudocode, flowchart, struktur data `struct Barang`, dan pembagian fungsi program.
-- **Bagian yang Diterima / Diubah / Ditolak:** Menerima konsep utama proyek dan rancangan algoritma. Menyesuaikan fitur program dengan kebutuhan proyek, yaitu pengaturan anggaran, penambahan barang, pencarian, pengurutan, dan rekomendasi pembelian.
-- **Cara Memeriksa Hasil:** Memeriksa kesesuaian rancangan dengan ketentuan tugas dosen dan memastikan alur algoritma dapat diterapkan menggunakan bahasa C.
+- **Pertanyaan / Perintah (Prompt):** Meminta penjelasan mengenai penggunaan `struct`, array, fungsi, serta algoritma Bubble Sort dan Linear Search untuk diterapkan dalam proyek.
+- **Ringkasan Keluaran AI:** Memberikan penjelasan singkat mengenai konsep dan contoh penerapannya dalam bahasa C.
+- **Bagian yang Diterima / Diubah / Ditolak:** Menggunakan penjelasan sebagai referensi dalam memahami dan menyusun program.
+- **Cara Memeriksa Hasil:** Mencoba menerapkan konsep tersebut pada program dan menjalankannya melalui VS Code.
 
-### Interaksi 2 – Pembuatan dan Perbaikan Kode Program C
+### Interaksi 2 – Bantuan Mengatasi Kesalahan Program
 
-- **Pertanyaan / Perintah (Prompt):** Meminta bantuan membuat dan mengembangkan kode bahasa C berdasarkan rancangan proyek, kemudian memperbaiki masalah yang muncul ketika program dijalankan, khususnya pada validasi input menu utama dan input anggaran.
-- **Ringkasan Keluaran AI:** Memberikan implementasi program yang menggunakan `struct`, array, fungsi, Bubble Sort, Linear Search, dan pendekatan greedy. AI juga memberikan penjelasan mengenai kesalahan input menggunakan `scanf()`, penanganan input karakter seperti `abc`, serta penggunaan `fgets()` dan `strtoll()` untuk validasi input.
-- **Bagian yang Diterima / Diubah / Ditolak:** Menerima struktur dasar program dan penerapan algoritma yang sesuai dengan rancangan. Melakukan beberapa penyesuaian pada kode, terutama bagian menu utama, validasi input, pengelolaan data, dan perhitungan rekomendasi pembelian.
-- **Cara Memeriksa Hasil:** Mengompilasi dan menjalankan program melalui VS Code menggunakan GCC, mencoba berbagai input, serta memeriksa apakah setiap menu dan fitur menghasilkan keluaran sesuai harapan.
+- **Pertanyaan / Perintah (Prompt):** Meminta bantuan ketika program mengalami kesalahan, khususnya masalah validasi input yang menyebabkan infinite loop saat pengguna memasukkan karakter selain angka.
+- **Ringkasan Keluaran AI:** Memberikan penjelasan mengenai penyebab kesalahan dan saran perbaikan pada bagian input program.
+- **Bagian yang Diterima / Diubah / Ditolak:** Menggunakan saran perbaikan dan menyesuaikan kembali kode agar input dapat diproses dengan benar.
+- **Cara Memeriksa Hasil:** Menjalankan program kembali dengan mencoba input angka maupun karakter untuk memastikan masalah sudah teratasi.
 
-### Interaksi 3 – Penyusunan Flowchart, Pengujian, dan Dokumentasi Proyek
+### Interaksi 3 – Bantuan Penyusunan Dokumentasi Proyek
 
-- **Pertanyaan / Perintah (Prompt):** Meminta bantuan membuat flowchart program untuk digunakan pada website draw.io, menyusun skenario pengujian, serta membuat dokumentasi proyek berupa rancangan, catatan proses pengerjaan, laporan, dan pernyataan penggunaan AI.
-- **Ringkasan Keluaran AI:** Memberikan rancangan flowchart utama dan flowchart algoritma sorting serta searching. AI juga membantu menyusun tabel kasus uji, menganalisis kendala program, dan membuat dokumentasi dalam format Markdown untuk repository GitHub.
-- **Bagian yang Diterima / Diubah / Ditolak:** Menerima struktur dokumentasi dan rancangan pengujian, kemudian menyesuaikan isi dokumen agar sesuai dengan nama proyek, fitur program, algoritma yang digunakan, serta proses pengembangan yang telah dilakukan.
-- **Cara Memeriksa Hasil:** Membandingkan isi dokumentasi dengan kode program, memeriksa kesesuaian flowchart dengan alur program, serta menjalankan skenario pengujian untuk memastikan hasil aktual sesuai dengan hasil yang diharapkan.
+- **Pertanyaan / Perintah (Prompt):** Meminta bantuan menyusun struktur flowchart, laporan akhir, catatan proses pengerjaan, dan README untuk repository GitHub.
+- **Ringkasan Keluaran AI:** Memberikan contoh struktur dan format dokumentasi yang sesuai dengan kebutuhan proyek.
+- **Bagian yang Diterima / Diubah / Ditolak:** Menggunakan struktur yang diberikan sebagai acuan, kemudian menyesuaikan isi dokumentasi berdasarkan fitur dan hasil pengerjaan program.
+- **Cara Memeriksa Hasil:** Mencocokkan dokumentasi dengan kode program dan memastikan seluruh fitur yang dijelaskan benar-benar tersedia.
 
 ---
 
